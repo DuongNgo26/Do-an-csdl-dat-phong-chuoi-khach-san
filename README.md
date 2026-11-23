@@ -3,8 +3,8 @@
 Đồ án Cơ sở dữ liệu, Bộ môn HTTT – Khoa CNTT, Trường Đại học Giao thông Vận tải.
 GV hướng dẫn: ThS. NCS Trần Đức Thắng.
 
-Nhóm: 2
-Thành viên: 
+Nhóm: 2  
+Thành viên:  
 Ngô Ánh Dương - Trưởng nhóm  
 Bùi Hải Dương - Thành viên  
 Ninh Thế Duy - Thành viên  
