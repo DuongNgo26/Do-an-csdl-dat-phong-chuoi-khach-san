@@ -5,11 +5,11 @@ GV hướng dẫn: ThS. NCS Trần Đức Thắng.
 
 Nhóm: 2
 Thành viên: 
-Ngô Ánh Dương - Trưởng nhóm
-Bùi Hải Dương - Thành viên
-Ninh Thế Duy - Thành viên
-Hoàng Quốc Đạt - Thành viên
-Hoàng Minh Đức - Thành viên
+Ngô Ánh Dương - Trưởng nhóm  
+Bùi Hải Dương - Thành viên  
+Ninh Thế Duy - Thành viên  
+Hoàng Quốc Đạt - Thành viên  
+Hoàng Minh Đức - Thành viên  
 
 ## Công nghệ
 - Node.js LTS
