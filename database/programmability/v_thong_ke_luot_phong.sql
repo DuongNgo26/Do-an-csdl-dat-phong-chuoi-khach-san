@@ -1,6 +1,4 @@
-DROP VIEW IF EXISTS public.v_cong_suat_phong;
-
-CREATE OR REPLACE VIEW public.thong_ke_luot_phong
+CREATE OR REPLACE VIEW public.v_thong_ke_luot_phong
 WITH (security_invoker = true) AS
 SELECT
     p.phong_id,
@@ -28,6 +26,3 @@ LEFT JOIN (
     FROM public.dat_phong
     GROUP BY phong_id
 ) dp ON dp.phong_id = p.phong_id;
-
--- KIỂM TRA VIEW
-SELECT * FROM public.thong_ke_luot_phong;
