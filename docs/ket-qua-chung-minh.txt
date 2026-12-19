@@ -1,0 +1,37 @@
+NOTICE:  truncate cascades to table "dich_vu"
+TRUNCATE TABLE
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+ERROR:  conflicting key value violates exclusion constraint "ex_dat_phong_khoang_ngay"
+DETAIL:  Key (phong_id, daterange(ngay_nhan, ngay_tra, '[)'::text))=(1, [2026-12-11,2026-12-12)) conflicts with existing key (phong_id, daterange(ngay_nhan, ngay_tra, '[)'::text))=(1, [2026-12-10,2026-12-13)).
+ERROR:  new row for relation "dat_phong" violates check constraint "ck_dat_phong_ngay"
+DETAIL:  Failing row contains (3, 1, 1, null, 2026-12-20, 2026-12-20, 2, 1500000.00, DA_DAT).
+INSERT 0 1
+ERROR:  conflicting key value violates exclusion constraint "ex_bang_gia_khoang_ngay"
+DETAIL:  Key (loai_phong_id, daterange(ngay_bat_dau, ngay_ket_thuc, '[]'::text))=(1, [2026-08-15,2026-09-16)) conflicts with existing key (loai_phong_id, daterange(ngay_bat_dau, ngay_ket_thuc, '[]'::text))=(1, [2026-06-01,2026-09-01)).
+UPDATE 1
+INSERT 0 1
+ERROR:  new row for relation "dat_phong" violates check constraint "ck_dat_phong_so_khach"
+DETAIL:  Failing row contains (5, 1, 1, null, 2026-12-20, 2026-12-22, 0, 1500000.00, DA_DAT).
+ERROR:  new row for relation "khach_san" violates check constraint "ck_khach_san_so_sao"
+DETAIL:  Failing row contains (2, KS Sai Sao, Ha Noi, X, 6, t).
+ERROR:  new row for relation "khuyen_mai" violates check constraint "ck_khuyen_mai_luot"
+DETAIL:  Failing row contains (1, null, TEST_LUOT, 100000.00, 2026-12-31, 5, 6).
+ERROR:  new row for relation "loai_phong" violates check constraint "ck_loai_phong_gia"
+DETAIL:  Failing row contains (2, 1, Gia Am, 2, -100.00).
+ERROR:  duplicate key value violates unique constraint "khach_san_ten_key"
+DETAIL:  Key (ten)=(KS Kiem Chung) already exists.
+ so_dat_phong 
+--------------
+            2
+(1 row)
+
+ so_bang_gia_mua 
+-----------------
+               1
+(1 row)
+
