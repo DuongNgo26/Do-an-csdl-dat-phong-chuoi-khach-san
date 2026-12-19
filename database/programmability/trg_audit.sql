@@ -1,4 +1,3 @@
-
 CREATE OR REPLACE FUNCTION trg_fn_audit()
 RETURNS trigger
 LANGUAGE plpgsql
@@ -39,26 +38,22 @@ BEGIN
 END;
 $$;
 
-
-CREATE TRIGGER trg_audit_dat_phong
+CREATE OR REPLACE TRIGGER trg_audit_dat_phong
 AFTER INSERT OR UPDATE OR DELETE ON dat_phong
 FOR EACH ROW
 EXECUTE FUNCTION trg_fn_audit('dat_phong_id');
 
-
-CREATE TRIGGER trg_audit_luu_tru
+CREATE OR REPLACE TRIGGER trg_audit_luu_tru
 AFTER INSERT OR UPDATE OR DELETE ON luu_tru
 FOR EACH ROW
 EXECUTE FUNCTION trg_fn_audit('luu_tru_id');
 
-
-CREATE TRIGGER trg_audit_hoa_don
+CREATE OR REPLACE TRIGGER trg_audit_hoa_don
 AFTER INSERT OR UPDATE OR DELETE ON hoa_don
 FOR EACH ROW
 EXECUTE FUNCTION trg_fn_audit('hoa_don_id');
 
-
-CREATE TRIGGER trg_audit_thanh_toan
+CREATE OR REPLACE TRIGGER trg_audit_thanh_toan
 AFTER INSERT OR UPDATE OR DELETE ON thanh_toan
 FOR EACH ROW
 EXECUTE FUNCTION trg_fn_audit('thanh_toan_id');
