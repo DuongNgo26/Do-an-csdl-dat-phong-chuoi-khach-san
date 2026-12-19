@@ -16,12 +16,17 @@ database/seed/*.csv
 database/seed/output/
 database/backup/*.dump
 database/backup/*.sql.gz
+backup_*.sql
+*.dump
 *.db
 *.sqlite
 
 # Log và file tạm
 *.log
 tmp/
+
+# File khóa và file tạm của Microsoft Office
+~$*
 
 # Trình soạn thảo và hệ điều hành
 .vscode/
